@@ -1,0 +1,17 @@
+{
+  "name": "master-project",
+  "version": "1.0.0",
+  "description": "master backend project",
+  "keywords": [
+    "node",
+    "javascript",
+    "mongos"
+  ],
+  "license": "ISC",
+  "author": "Darshil Ambaliya",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
